@@ -44,7 +44,7 @@
 
     * [Mock Javascript Server](https://github.com/heswell/viewserver.js)  (this is a mock javascript server to return data for the tables) 
 
-9. In Ubuntu navigate to repo and run 'code .' 
+9. In Ubuntu navigate to repo and run `code .` 
  
  
  
