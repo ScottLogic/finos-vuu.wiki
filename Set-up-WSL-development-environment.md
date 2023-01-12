@@ -17,7 +17,7 @@
 
     * If not set correctly, run in Powershell `wsl --set-version Ubuntu-20.04 2` 
 
-5. To enable copy/pasting in Ubuntu: right-click on the top bar in Ubuntu -> properties -> tick 'Use Ctrl+Shift+C/V as Copy/Paste'. 
+5. To enable copy/pasting in Ubuntu: right-click on the top bar -> properties -> tick 'Use Ctrl+Shift+C/V as Copy/Paste'. 
 
 6. Install your basic development tools by running in Ubuntu (in order) 
 
