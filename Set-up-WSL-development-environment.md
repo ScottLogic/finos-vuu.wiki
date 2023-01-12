@@ -9,11 +9,11 @@
     * Install Ubuntu 20.04.5 LTS from the Microsoft store 
 
        _Or_
-    * In powershell run the command `wsl.exe --install -d Ubuntu-20.04`. Run `wsl --list –online` to list possible distributions that can be used with WSL 
+    * In powershell run the command `wsl --install -d Ubuntu-20.04`. Run `wsl --list –online` to list possible distributions that can be used with WSL 
 
 3. Set a username and password etc (click open if installed via Microsoft Store first) 
 
-4. Check that 20.04 WSL Version 2 is your default environment by running in Powershell `wsl -l –v` 
+4. Check that 20.04 WSL Version 2 is your default environment by running in Powershell `wsl.exe -l –v` 
 
     * If not set correctly, run in Powershell `wsl --set-version Ubuntu-20.04 2` 
 
