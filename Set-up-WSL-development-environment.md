@@ -17,7 +17,9 @@
 
     * If not set correctly, run in Powershell `wsl --set-version Ubuntu-20.04 2` 
 
-5. Install your basic development tools by running in Ubuntu (in order) 
+5. To enable copy/pasting in Ubuntu: right-click on the top bar in Ubuntu -> properties -> enable 'Use Ctrl+Shift+C/V as Copy/Paste'. 
+
+6. Install your basic development tools by running in Ubuntu (in order) 
 
     * `sudo apt update`
 
@@ -31,20 +33,20 @@
 
     * `nvm install node` 
 
-6. [Install google-chrome on WSL](https://learn.microsoft.com/en-us/windows/wsl/tutorials/gui-apps#install-google-chrome-for-linux)  
+7. [Install google-chrome on WSL](https://learn.microsoft.com/en-us/windows/wsl/tutorials/gui-apps#install-google-chrome-for-linux)  
 
     * In Ubuntu run `google-chrome`. A GUI window with linux chrome will open 
  
-7. In windows Visual Studio Code install the extension [Remote Development](https://code.visualstudio.com/docs/remote/remote-overview)
+8. In windows Visual Studio Code install the extension [Remote Development](https://code.visualstudio.com/docs/remote/remote-overview)
     * if you want to use any other extension in WSL Ubuntu Land you will need to install the WSL version
 
-8. Clone repos in Ubuntu 
+9. Clone repos in Ubuntu 
 
     * [Scott Logic Fork of Vuu](https://github.com/ScottLogic/finos-vuu)
 
     * [Mock Javascript Server](https://github.com/heswell/viewserver.js)  (this is a mock javascript server to return data for the tables) 
 
-9. In Ubuntu navigate to repo and run `code .` 
+10. In Ubuntu navigate to repo and run `code .` 
  
  
  
