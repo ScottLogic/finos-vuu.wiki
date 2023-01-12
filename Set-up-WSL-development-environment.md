@@ -13,7 +13,7 @@
 
 3. Set a username and password etc (click open if installed via Microsoft Store first) 
 
-4. Check that 20.04 WSL Version 2 is your default environment by running in Powershell `wsl.exe -l –v` 
+4. Check that 20.04 WSL Version 2 is your default environment by running in Powershell `wsl -l –v` 
 
     * If not set correctly, run in Powershell `wsl --set-version Ubuntu-20.04 2` 
 
