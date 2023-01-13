@@ -36,6 +36,7 @@
 7. [Install google-chrome on WSL](https://learn.microsoft.com/en-us/windows/wsl/tutorials/gui-apps#install-google-chrome-for-linux)  
 
     * In Ubuntu run `google-chrome`. A GUI window with linux chrome will open 
+    * if it doesn't open, run `wsl --update` and then `wsl --shutdown` in powershell. [Get GUI working in WSL](https://learn.microsoft.com/en-us/windows/wsl/tutorials/gui-apps#existing-wsl-install)
  
 8. In windows Visual Studio Code install the extension [Remote Development](https://code.visualstudio.com/docs/remote/remote-overview)
     * if you want to use any other extension in WSL Ubuntu Land you will need to install the WSL version
