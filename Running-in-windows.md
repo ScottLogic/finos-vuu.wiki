@@ -45,3 +45,7 @@
 
 ![image](https://user-images.githubusercontent.com/11511477/212293989-fd750337-f674-47f1-b394-33435c19612a.png)
 
+If are getting a 'certificate-unknown' error, set 'Allow invalid certificates for resources loaded from localhost' to 'Enabled' in your chrome settings here:
+
+[link to chrome settings](chrome://flags/#allow-insecure-localhost)
+
