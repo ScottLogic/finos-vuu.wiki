@@ -47,5 +47,5 @@
 
 If are getting a 'certificate-unknown' error, set 'Allow invalid certificates for resources loaded from localhost' to 'Enabled' in your chrome settings here:
 
-[link to chrome settings](chrome://flags/#allow-insecure-localhost)
+chrome://flags/#allow-insecure-localhost
 
