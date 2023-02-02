@@ -45,7 +45,12 @@
 
 ![image](https://user-images.githubusercontent.com/11511477/212293989-fd750337-f674-47f1-b394-33435c19612a.png)
 
-If you are getting a 'certificate-unknown' error, set 'Allow invalid certificates for resources loaded from localhost' to 'Enabled' in your chrome settings here:
+# Troubleshooting
+
+- 'certificate-unknown' error: set 'Allow invalid certificates for resources loaded from localhost' to 'Enabled' in your chrome settings here:
 
 chrome://flags/#allow-insecure-localhost
+
+- 'class Main not found' error: go to settings->Build, Execution, Deployment->Compiler->Scala Compiler and set 'Incrementality type' to 'Zinc'
+- General build errors: deleting the .idea folder from the root of the project and rebuilding can resolve some intermittent build errors.
 
